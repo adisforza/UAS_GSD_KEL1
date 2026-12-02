@@ -11,4 +11,4 @@ on this project we
 |Salma  Latifa K.     | 24031554089|
 |E. Adi Sforza S.R.   | 24031554113|
 |Faiz Azmin Ahmad     | 24031554175|
-|Indah Faizah Salsabillah Ramdhany Wadjo | 2031554210|
+|Indah Faizah Salsabillah Ramdhany Wadjo | 24031554210|
