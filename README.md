@@ -9,6 +9,6 @@ on this project we
 |----|---|
 |Ivan Andika Setyawan | 24031554085|
 |Salma  Latifa K.     | 24031554089|
-|E. Adi Sforza S.R.   | 2003155413 |
-|Faiz Azmin Ahmad     | 2403155175 |
+|E. Adi Sforza S.R.   | 24031554113|
+|Faiz Azmin Ahmad     | 24031554175|
 |Indah Faizah Salsabillah Ramdhany Wadjo | 2031554210|
