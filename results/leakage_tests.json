@@ -1,0 +1,17 @@
+{
+  "test_window_dates_strictly_before": "LOLOS",
+  "test_features_bruteforce": "LOLOS",
+  "test_target_shuffle_invariance": "LOLOS",
+  "test_scaler_train_only": "LOLOS",
+  "test_split_disjoint_by_date_tables": "LOLOS",
+  "test_feature_columns_whitelist": "LOLOS",
+  "test_first_game_flags": "LOLOS",
+  "test_assist_definition": "LOLOS",
+  "test_minutes_sum": "LOLOS",
+  "test_player_team_key": "LOLOS",
+  "test_split_disjoint_by_date": "LOLOS",
+  "test_no_assists_edge_in_inputs": "LOLOS",
+  "test_feature_dims": "LOLOS",
+  "test_candidate_pairs": "LOLOS",
+  "test_first_game_flags_graph": "LOLOS"
+}
