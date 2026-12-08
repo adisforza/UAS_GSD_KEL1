@@ -1,0 +1,23 @@
+cek,PRD,hasil,status
+assist (msg_type 1 + player2 terisi),65312,65312,OK
+assist cocok pola '(n AST)',65312,65312,OK
+assist dipetakan ke pasangan (tidak hilang),65312,65312,OK
+pemain unik pada lineup,569,569,OK
+jumlah tim,30,30,OK
+laga,1230,1230,OK
+tim dengan tepat 82 laga,30,30,OK
+baris pemain-laga,26306,26306,OK
+pemain-laga dengan 0 detik,3,3,OK
+laga dgn total menit = 10 x detik laga/60,1230,1230,OK
+laga reguler (2.880 dtk) dgn total 480 menit,1170,1170,OK
+rata-rata assist per laga,53.1,53.1,OK
+rata-rata pasangan assist unik per laga,39,38.9,BEDA
+rata-rata roster per tim-laga (detik>0),10.7,10.7,OK
+min / maks roster,7 / 15,7 / 15,OK
+pemain lebih dari satu tim,81,81,OK
+msg_type 1 / 2 / 3,102566 / 116961 / 53312,102566 / 116961 / 53312,OK
+msg_type 8 player2 terisi (BUKAN assist),59784,59784,OK
+msg_type 10 player2 terisi (BUKAN assist),2093,2093,OK
+assist dengan pengumpan tidak ada di lineup,0,0,OK
+assist lintas tim (pengumpan beda tim dg pencetak),0,0,OK
+"laga dengan baris starter (msg 12, periode 1)",1230,1230,OK

@@ -1,0 +1,60 @@
+{
+  "PLAYER_FEATS": [
+    "height_cm",
+    "weight_kg",
+    "age",
+    "has_profile",
+    "is_home",
+    "team_rest_days",
+    "team_b2b",
+    "team_game_no",
+    "is_starter",
+    "n_prev_games_with_team",
+    "last_played",
+    "last_min",
+    "last_fga",
+    "last_pts",
+    "last_ast_given",
+    "last_ast_recv",
+    "avgK_min",
+    "avgK_fga",
+    "avgK_pts",
+    "avgK_ast_given",
+    "avgK_ast_recv",
+    "avgK_played_rate",
+    "has_prev_game"
+  ],
+  "TEAM_FEATS": [
+    "is_home",
+    "rest_days",
+    "b2b",
+    "game_no",
+    "last_win",
+    "last_margin",
+    "has_prev_game",
+    "avgK_win_rate",
+    "avgK_margin"
+  ],
+  "PAIR_FEATS": [
+    "last_secs_together",
+    "last_ast_u2v",
+    "avgK_secs_together",
+    "avgK_ast_u2v"
+  ],
+  "PLAYER_KEYS": [
+    "game_id",
+    "team",
+    "player_id"
+  ],
+  "TEAM_KEYS": [
+    "game_id",
+    "team"
+  ],
+  "PAIR_KEYS": [
+    "game_id",
+    "team",
+    "u",
+    "v",
+    "hist_ok"
+  ]
+}

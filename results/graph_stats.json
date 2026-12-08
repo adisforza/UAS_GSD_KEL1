@@ -1,0 +1,100 @@
+{
+  "K10": {
+    "train": {
+      "n_graphs": 863,
+      "n_graphs_prd": 863,
+      "n_candidates": 185314,
+      "n_candidates_prd": 185354,
+      "n_positive": 33396,
+      "n_positive_prd": 33396,
+      "pct_positive": 18.02,
+      "count_eq1_pct": 74.0,
+      "count_eq2_pct": 18.7,
+      "count_ge3_pct": 7.3,
+      "count_mean_pos": 1.366,
+      "count_max": 10,
+      "mean_players": 21.5
+    },
+    "val": {
+      "n_graphs": 189,
+      "n_graphs_prd": 189,
+      "n_candidates": 38522,
+      "n_candidates_prd": 38522,
+      "n_positive": 7431,
+      "n_positive_prd": 7431,
+      "pct_positive": 19.29,
+      "count_eq1_pct": 74.4,
+      "count_eq2_pct": 18.0,
+      "count_ge3_pct": 7.6,
+      "count_mean_pos": 1.365,
+      "count_max": 10,
+      "mean_players": 21.0
+    },
+    "test": {
+      "n_graphs": 178,
+      "n_graphs_prd": 178,
+      "n_candidates": 37312,
+      "n_candidates_prd": 37330,
+      "n_positive": 6997,
+      "n_positive_prd": 6997,
+      "pct_positive": 18.75,
+      "count_eq1_pct": 73.5,
+      "count_eq2_pct": 19.1,
+      "count_ge3_pct": 7.4,
+      "count_mean_pos": 1.367,
+      "count_max": 7,
+      "mean_players": 21.2
+    },
+    "assists_in_candidates": 65312,
+    "assists_total_pair_game": 65312
+  },
+  "K5": {
+    "train": {
+      "n_graphs": 863,
+      "n_graphs_prd": 863,
+      "n_candidates": 185314,
+      "n_candidates_prd": 185354,
+      "n_positive": 33396,
+      "n_positive_prd": 33396,
+      "pct_positive": 18.02,
+      "count_eq1_pct": 74.0,
+      "count_eq2_pct": 18.7,
+      "count_ge3_pct": 7.3,
+      "count_mean_pos": 1.366,
+      "count_max": 10,
+      "mean_players": 21.5
+    },
+    "val": {
+      "n_graphs": 189,
+      "n_graphs_prd": 189,
+      "n_candidates": 38522,
+      "n_candidates_prd": 38522,
+      "n_positive": 7431,
+      "n_positive_prd": 7431,
+      "pct_positive": 19.29,
+      "count_eq1_pct": 74.4,
+      "count_eq2_pct": 18.0,
+      "count_ge3_pct": 7.6,
+      "count_mean_pos": 1.365,
+      "count_max": 10,
+      "mean_players": 21.0
+    },
+    "test": {
+      "n_graphs": 178,
+      "n_graphs_prd": 178,
+      "n_candidates": 37312,
+      "n_candidates_prd": 37330,
+      "n_positive": 6997,
+      "n_positive_prd": 6997,
+      "pct_positive": 18.75,
+      "count_eq1_pct": 73.5,
+      "count_eq2_pct": 19.1,
+      "count_ge3_pct": 7.4,
+      "count_mean_pos": 1.367,
+      "count_max": 7,
+      "mean_players": 21.2
+    },
+    "assists_in_candidates": 65312,
+    "assists_total_pair_game": 65312
+  }
+}

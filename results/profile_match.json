@@ -1,0 +1,29 @@
+{
+  "mode": "normal",
+  "n_players": 569,
+  "height_weight_matched": 461,
+  "height_weight_pct": 81.0,
+  "prd_height_weight": "461/569 (81%)",
+  "position_matched": 567,
+  "position_pct": 99.6,
+  "prd_position": "566/569 (99,5%)",
+  "selisih_hw": 0,
+  "selisih_pos": 1,
+  "age_source": "NBA25_output.csv (usia musim 2024-25)",
+  "nama_ganda_di_nba_players_csv": [],
+  "pemain_beda_posisi_antar_baris": [
+    "anthony davis",
+    "caris levert",
+    "dennis schroder",
+    "jaden springer",
+    "jared butler",
+    "jimmy butler",
+    "kj martin",
+    "kyle anderson",
+    "marvin bagley",
+    "pete nance",
+    "zach collins",
+    "zach lavine"
+  ],
+  "n_age_missing_among_has_profile": 1
+}
