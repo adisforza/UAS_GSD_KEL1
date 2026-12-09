@@ -1,0 +1,13 @@
+{
+  "K": 10,
+  "lambda_poisson": 0.25,
+  "pos_weight": 2.1,
+  "hidden_dim": 64,
+  "embedding_dim": 32,
+  "dropout": 0.2,
+  "lr": 0.001,
+  "weight_decay": 0.0005,
+  "batch_size": 32,
+  "max_epochs": 100,
+  "patience": 15
+}
