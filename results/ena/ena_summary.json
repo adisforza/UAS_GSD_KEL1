@@ -1,0 +1,38 @@
+{
+  "periode": "22 Okt 2024 - 25 Feb 2025",
+  "n_laga": 863,
+  "n_simpul": 534,
+  "n_busur": 5821,
+  "densitas": 0.0205,
+  "reciprocity": 0.826,
+  "komponen_lemah": 6,
+  "klaster_rata2": 0.743,
+  "hetero_assist": 0.894,
+  "hetero_acak": 0.848,
+  "sparsity_per_partisi": [
+    {
+      "partisi": "latih",
+      "kandidat": 185314,
+      "positif": 33396,
+      "total_assist": 45609.0,
+      "positif_%": 18.0,
+      "sparsity_%": 82.0
+    },
+    {
+      "partisi": "validasi",
+      "kandidat": 38522,
+      "positif": 7431,
+      "total_assist": 10140.0,
+      "positif_%": 19.3,
+      "sparsity_%": 80.7
+    },
+    {
+      "partisi": "uji",
+      "kandidat": 37312,
+      "positif": 6997,
+      "total_assist": 9563.0,
+      "positif_%": 18.8,
+      "sparsity_%": 81.2
+    }
+  ]
+}
