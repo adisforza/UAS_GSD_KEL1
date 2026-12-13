@@ -1,0 +1,14 @@
+metric,heterogeneous,homogeneous
+auc_roc,0.7794 ± 0.0005,0.7741 ± 0.0005
+average_precision,0.4759 ± 0.0009,0.4723 ± 0.0009
+hits_at_3,0.7869 ± 0.0019,0.7978 ± 0.0020
+hits_at_5,0.9131 ± 0.0024,0.9048 ± 0.0006
+mrr,0.6412 ± 0.0028,0.6666 ± 0.0024
+count_all_mae,0.3410 ± 0.0074,0.3363 ± 0.0055
+count_all_rmse,0.5577 ± 0.0007,0.5593 ± 0.0002
+count_all_spearman,0.3894 ± 0.0004,0.3820 ± 0.0007
+count_all_poisson_deviance,0.6848 ± 0.0008,0.6916 ± 0.0003
+count_positive_mae,0.8756 ± 0.0187,0.9070 ± 0.0117
+count_positive_rmse,1.0986 ± 0.0169,1.1279 ± 0.0097
+count_positive_spearman,0.3126 ± 0.0015,0.3052 ± 0.0009
+count_positive_poisson_deviance,1.7663 ± 0.1087,1.9129 ± 0.0791

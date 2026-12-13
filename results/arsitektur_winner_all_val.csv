@@ -1,0 +1,14 @@
+metric,model_terbaik,nilai_mean,std
+auc_roc,Heterogeneous GraphSAGE,0.7794197204267792,0.000454020247041
+average_precision,Heterogeneous GraphSAGE,0.4759150936416212,0.0009354692682633
+count_all_mae,GATv2,0.3336883127689362,0.005610572485102043
+count_all_poisson_deviance,Heterogeneous GraphSAGE,0.6848487598494979,0.0008349260531215
+count_all_rmse,Heterogeneous GraphSAGE,0.5576853675487206,0.000744342619398
+count_all_spearman,Heterogeneous GraphSAGE,0.3894247351174332,0.0004171601133912
+count_positive_mae,Heterogeneous GraphSAGE,0.875556709826595,0.0187362552994916
+count_positive_poisson_deviance,Heterogeneous GraphSAGE,1.7663384501605237,0.1087035962008491
+count_positive_rmse,Heterogeneous GraphSAGE,1.0986311711112005,0.0168994830298776
+count_positive_spearman,Heterogeneous GraphSAGE,0.3125825608596596,0.0014679938679611
+hits_at_3,Homogeneous GraphSAGE,0.7977505112474438,0.001999755339019223
+hits_at_5,Heterogeneous GraphSAGE,0.9130549161460044,0.0023552784714857
+mrr,Homogeneous GraphSAGE,0.6666055381340927,0.0023513326598702503
