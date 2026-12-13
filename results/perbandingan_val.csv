@@ -1,0 +1,8 @@
+baseline,auc_roc,average_precision,hits_at_3,hits_at_5,mrr,count_all_mae,count_all_spearman,count_all_poisson_deviance
+last_game_assists,0.590,0.259,0.677,0.823,0.555,0.341,0.203,6.571
+last_game_seconds_together,0.668,0.328,0.727,0.868,0.583,-,-,-
+historical_mean_assists,0.733,0.426,0.753,0.888,0.617,0.327,0.330,1.460
+mlp_no_graph,0.772,0.471,0.786,0.911,0.646,0.327,0.380,0.696
+train_mean_count,-,-,-,-,-,0.414,-,0.926
+mlp_link_probability_x_train_positive_mean,0.772,0.471,0.786,0.911,0.646,0.340,0.380,0.699
+GNN Hetero-GraphSAGE (5 seed),0.779 ± 0.000,0.476 ± 0.001,0.800 ± 0.003,0.907 ± 0.003,0.662 ± 0.005,0.341 ± 0.007,0.389 ± 0.000,0.685 ± 0.001
