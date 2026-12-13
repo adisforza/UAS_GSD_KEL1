@@ -1,0 +1,14 @@
+metric,full_model,without_opponent,without_pair_history,without_player_history,without_profile,without_team_history
+auc_roc,0.7794,0.7809,0.7791,0.7532,0.7791,0.7813
+average_precision,0.4759,0.4761,0.4757,0.4354,0.4764,0.4771
+hits_at_3,0.7869,0.7891,0.7861,0.7656,0.799,0.788
+hits_at_5,0.9131,0.911,0.9104,0.8773,0.9044,0.9117
+mrr,0.6412,0.6448,0.6424,0.631,0.6626,0.6435
+count_all_mae,0.341,0.3394,0.3424,0.3523,0.3428,0.3394
+count_all_rmse,0.5577,0.5578,0.5578,0.575,0.558,0.557
+count_all_spearman,0.3894,0.3907,0.3888,0.3532,0.3884,0.3915
+count_all_poisson_deviance,0.6848,0.683,0.686,0.7301,0.6861,0.6818
+count_positive_mae,0.8756,0.8783,0.8734,0.9202,0.8779,0.8742
+count_positive_rmse,1.0986,1.1005,1.0968,1.1505,1.1006,1.0962
+count_positive_spearman,0.3126,0.3128,0.3119,0.265,0.3099,0.3131
+count_positive_poisson_deviance,1.7663,1.7782,1.7537,1.9727,1.759,1.7637

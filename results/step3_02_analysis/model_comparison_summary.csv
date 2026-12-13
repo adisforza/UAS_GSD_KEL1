@@ -1,0 +1,12 @@
+metric,nilai_heterogeneous_gnn,model_terbaik,nilai_terbaik,gnn_terbaik
+auc_roc,0.7862207961655346,Heterogeneous GraphSAGE,0.7862207961655346,Ya
+average_precision,0.4860201971576955,Heterogeneous GraphSAGE,0.4860201971576955,Ya
+hits_at_3,0.7907317073170732,mlp_no_graph,0.794425087108014,Tidak
+hits_at_5,0.9075261324041812,mlp_no_graph,0.9094076655052264,Tidak
+mrr,0.6479056027209337,mlp_no_graph,0.6537992872400539,Tidak
+count_all_spearman,0.3939898147667926,Heterogeneous GraphSAGE,0.3939898147667926,Ya
+count_positive_spearman,0.3073393493645558,Heterogeneous GraphSAGE,0.3073393493645558,Ya
+count_all_mae,0.3313667329591493,mlp_no_graph,0.3132427619674396,Tidak
+count_all_rmse,0.5443950875832089,Heterogeneous GraphSAGE,0.5443950875832089,Ya
+count_positive_mae,0.8861468127545571,Heterogeneous GraphSAGE,0.8861468127545571,Ya
+count_positive_rmse,1.0950251690964643,Heterogeneous GraphSAGE,1.0950251690964643,Ya
